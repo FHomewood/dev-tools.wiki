@@ -7,4 +7,7 @@ While the release process here is rather simple, it's important to have this inf
 4. Update the python project TOML file to contain the correct semantic version.
 5. Update the read-me file to contain the correct semantic version, including in the tag hyperlink.
 6. Name the release in the read-me file, use a {{ adjective }} {{ noun }} structure where the adjective is related to the noun in some way.
-7. 
+7. Create a pull request to merge `release/x.y.z`⇒`main`. Use [this PR](https://github.com/FHomewood/dev-tools/pull/42) for reference.
+8. Create a pull request to merge `release/x.y.z`⇒`develop`. Use [this PR](https://github.com/FHomewood/dev-tools/pull/43) for reference.
+9. Create a new release, assigning a tag to the most recent commit to main. Include the change-log notes and a release statement of a paragraph or so.
+10. 
